@@ -1,0 +1,4 @@
+torch>=2.1.0
+transformers>=4.36.0
+datasets>=2.16.0
+rccl>=2.18.0
